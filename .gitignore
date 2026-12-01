@@ -1,0 +1,11 @@
+.tools/
+build/
+build-*/
+dist/*
+!dist/MousePen-5.4.0-Windows-x64.zip
+MousePen-first-trial.png
+mousepen-diagnostics.txt
+*.user
+*.log
+mousepen-settings.json
+mousepen-settings.json.tmp

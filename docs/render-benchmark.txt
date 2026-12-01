@@ -1,0 +1,5 @@
+Deterministic 12000-point scene; two views; constant width; cached paths.
+Warm frames: 60
+Render p50 ms: 9.7188
+Render p95 ms: 10.621
+Paint/EndDraw timing only. Not input latency or hardware-to-photon latency.

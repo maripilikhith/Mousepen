@@ -1,0 +1,21 @@
+MousePen 5.0 diagnostic snapshot
+Raw Input registered: 1
+Raw Input error: 0
+Samples: 0
+Stale: 0
+Other devices: 0
+Absolute rejected: 0
+Cancellations: 2
+Output failures: 0
+Canvas strokes: 19
+Canvas points: 556
+Local pen test passed: 1
+Injection error: 0
+Pointer hover/down/move/up: 2/2/4/2
+Smoke PNG exported: 1
+Smoke emergency restoration: 1
+Last render duration ms: 2.6225
+Global suppression: not installed
+External apps: untested
+Receipt-to-render latency: not measured (no physical ink samples).
+EndDraw timing is not hardware-to-photon latency.

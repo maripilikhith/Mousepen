@@ -1,0 +1,3 @@
+raw: samples=100400, process_p50_us=0.4, process_p95_us=0.4, strokes=200, output_moves=100000, path_length=100000
+filtered: samples=100400, process_p50_us=0.7, process_p95_us=0.7, strokes=200, output_moves=342200, path_length=96953.7
+Synthetic deterministic replay; engine processing only. Not device-to-render or handwriting-quality measurement.
